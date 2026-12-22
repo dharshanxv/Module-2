@@ -9,9 +9,23 @@ To write a Python program to convert the number **16** into its **binary represe
 3. Print the result.
 
 ## 🧾 Program
+```python
+def result(a, b):
+    print("Modulo:", a % b)
 
-Add Code Here
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+result(a, b)
+```
+
 
 ## Output
+```text
+Enter first number: 10
+Enter second number: 3
+Modulo: 1
+```
 
 ## Result
+Thus, the Python program to define a function that accepts two values and returns their modulo using the % operator was successfully executed and the expected output was obtained.
